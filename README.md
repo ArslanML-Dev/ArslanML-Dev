@@ -1,8 +1,16 @@
 # 👋 𝗛𝗲𝘆 𝗧𝗵𝗲𝗿𝗲!  
 
 ## 👤 𝐈'𝐦 𝐀𝐫𝐬𝐥𝐚𝐧 𝐊𝐡𝐚𝐧  
-### Portfolio -> [arslan-portfolio-lac.vercel.app](https://arslan-portfolio-lac.vercel.app)  
-### Resume &nbsp;&nbsp; -> [![Resume](https://img.shields.io/badge/Resume-%231d4ed8.svg?logo=adobe-acrobat-reader&logoColor=white)](https://arslan-portfolio-lac.vercel.app/resume.pdf)
+
+<p align="left">
+  <a href="https://arslan-portfolio-lac.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Visit_My_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://arslan-portfolio-lac.vercel.app/resume.pdf" target="_blank">
+    <img src="https://img.shields.io/badge/View_My_Resume-1d4ed8?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white" alt="Resume" />
+  </a>
+</p>
 
 
 💻 𝗔𝗰𝘁𝗶𝘃𝗲𝗹𝘆 𝘂𝗽𝘀𝗸𝗶𝗹𝗹𝗶𝗻𝗴 𝘄𝗶𝘁𝗵 𝘁𝗵𝗲 𝗹𝗮𝘁𝗲𝘀𝘁 𝘁𝗲𝗰𝗵 𝘀𝘁𝗮𝗰𝗸 𝗮𝗻𝗱 𝗮𝗽𝗽𝗹𝘆𝗶𝗻𝗴 𝗶𝘁 𝘁𝗼 𝗽𝗿𝗮𝗰𝘁𝗶𝗰𝗮𝗹 𝗽𝗿𝗼𝗷𝗲𝗰𝘁𝘀  
