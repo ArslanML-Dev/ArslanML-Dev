@@ -4,11 +4,11 @@
 
 <p align="left">
   <a href="https://arslan-portfolio-lac.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Visit_My_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Visit_My_Portfolio-%2306b6d4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   &nbsp;&nbsp;
   <a href="https://arslan-portfolio-lac.vercel.app/resume.pdf" target="_blank">
-    <img src="https://img.shields.io/badge/View_My_Resume-1d4ed8?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white" alt="Resume" />
+    <img src="https://img.shields.io/badge/View_My_Resume-%237c3aed?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white" alt="Resume" />
   </a>
 </p>
 
