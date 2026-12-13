@@ -1,42 +1,96 @@
-## Hi, I'm Arslan Khan
+<p align="center">
+  <img src="assets/banner.png" width="100%" alt="Arslan Khan, AI/ML engineer from Lucknow, B.Tech CSE (Data Science), class of 2028">
+</p>
 
-I'm a B.Tech CSE (Data Science) student at GL Bajaj, Greater Noida (graduating 2028), from Lucknow. I like building AI things that real people can open in a browser, and I usually do my best work after 11 PM.
+```console
+$ whoami
+arslan khan · from lucknow · b.tech cse (data science) at gl bajaj, greater noida · class of 2028
 
-Right now I'm looking for **AI/ML and SDE internships**.
+$ cat now.txt
+looking for AI/ML and SDE internships
 
-[Portfolio](https://arslan-portfolio-lac.vercel.app) · [Resume](https://arslan-portfolio-lac.vercel.app/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/arslan-khan-ab41b62ba/) · [LeetCode](https://leetcode.com/u/arslantechno05/) · [CodeChef](https://www.codechef.com/users/arslanml_dev) · arslantechno05@gmail.com
+$ echo $BEST_HOURS
+after 11 pm
+```
+
+I like building AI things that real people can open in a browser, not notebooks that only I can run. All three projects below are live, and each README shows how it actually works inside.
+
+**[Portfolio](https://arslan-portfolio-lac.vercel.app)** · **[Resume](https://arslan-portfolio-lac.vercel.app/resume.pdf)** · [LinkedIn](https://www.linkedin.com/in/arslan-khan-ab41b62ba/) · [LeetCode](https://leetcode.com/u/arslantechno05/) · [CodeChef](https://www.codechef.com/users/arslanml_dev) · arslantechno05@gmail.com
 
 ---
 
-### What I've built
+## Things I've built
 
-**[MindStage](https://github.com/ArslanML-Dev/mindstage)** · [live](https://mindstage-ai.vercel.app)
+<a href="https://github.com/ArslanML-Dev/mindstage"><img src="https://raw.githubusercontent.com/ArslanML-Dev/mindstage/main/docs/assets/banner.png" width="100%" alt="MindStage banner"></a>
+
+**[MindStage](https://github.com/ArslanML-Dev/mindstage)** · [open it live](https://mindstage-ai.vercel.app)
 A teacher uploads notes and Gemini turns them into a live, visual lesson. Students join with a 6-letter code and follow along over WebSockets, and their doubts are answered only from the teacher's notes (RAG on pgvector). Every lesson the model returns is checked against a strict Pydantic schema, and 21 tests run in CI.
 `FastAPI` `PostgreSQL + pgvector` `Gemini` `WebSockets` `Next.js` `Docker`
 
-**[Bio Mantra](https://github.com/ArslanML-Dev/biomantra)** · [live](https://biomantra.vercel.app)
+<a href="https://github.com/ArslanML-Dev/biomantra"><img src="https://raw.githubusercontent.com/ArslanML-Dev/biomantra/master/docs/assets/banner.png" width="100%" alt="Bio Mantra banner"></a>
+
+**[Bio Mantra](https://github.com/ArslanML-Dev/biomantra)** · [open it live](https://biomantra.vercel.app)
 Forecasts tomorrow's PM2.5 for a campus and explains it in one plain sentence, in English or Hindi. LightGBM trained on 37,008 hourly readings gets 26% lower error than a persistence baseline (MAE 18.1 vs 24.3 µg/m³) and 77% recall on Poor-or-worse days. It also rewards eco-actions, checking each photo with YOLOv8, a geofence and a duplicate check before anyone gets points.
 `LightGBM` `SHAP` `YOLOv8` `FastAPI` `React + Capacitor` `Docker`
 
-**[Yatra AI](https://github.com/ArslanML-Dev/yatra-ai)** · [live](https://yatra-ai-five.vercel.app)
+<a href="https://github.com/ArslanML-Dev/yatra-ai"><img src="https://raw.githubusercontent.com/ArslanML-Dev/yatra-ai/master/docs/assets/banner.png" width="100%" alt="Yatra AI banner"></a>
+
+**[Yatra AI](https://github.com/ArslanML-Dev/yatra-ai)** · [open it live](https://yatra-ai-five.vercel.app)
 Built for Smart India Hackathon 2026. You describe a Lucknow trip in one sentence, typed or spoken, and a rule-based NLU and itinerary engine turns it into a day-wise plan: places are scored, grouped into 4 km clusters so each day stays in one area, and fitted into time slots. You can then edit it by chatting ("make day 2 more relaxed").
 `TypeScript` `Next.js` `Leaflet + OpenStreetMap` `Web Speech API`
 
 ---
 
-### Competitive programming
+## How the three fit together
+
+They look unrelated, but each one is the same move: take something messy that a normal person says or uploads, and turn it into something checked and structured that they can act on.
+
+```mermaid
+flowchart LR
+    a["Teacher's notes"]:::in --> b["Gemini lesson<br/>checked by a schema"]:::mid --> c["Live class<br/>MindStage"]:::out
+    d["Hourly air + weather"]:::in --> e["LightGBM + SHAP<br/>one-line reason"]:::mid --> f["Tomorrow's air<br/>Bio Mantra"]:::out
+    g["One sentence<br/>about a trip"]:::in --> h["Rule-based NLU<br/>+ itinerary engine"]:::mid --> i["Day-wise plan<br/>Yatra AI"]:::out
+
+    classDef in fill:#e6f2fb,stroke:#3a8fd6,color:#0b2545
+    classDef mid fill:#13315c,stroke:#13315c,color:#ffffff
+    classDef out fill:#8ecae6,stroke:#13315c,color:#0b2545
+```
+
+## Competitive programming
 
 - CodeChef **2-Star**, max rating **1497**, best rank **474** (Monday Munch 032), 15 rated contests
 - **170+** problems solved on CodeChef and LeetCode
 - Doing a 30-day DSA challenge in public on LinkedIn, one post a day
 
-### What I work with
+## What I work with
 
-**Languages:** Python, SQL
-**ML:** scikit-learn, LightGBM, SHAP, PyTorch basics, YOLOv8, Pandas, NumPy
-**GenAI:** RAG, pgvector, Gemini and OpenAI APIs, prompt engineering
-**Backend and deploy:** FastAPI, REST, WebSockets, PostgreSQL, Docker, GitHub Actions, Vercel, Render
+```mermaid
+mindmap
+  root((Arslan))
+    Languages
+      Python
+      SQL
+    ML
+      scikit-learn
+      LightGBM
+      SHAP
+      PyTorch basics
+      YOLOv8
+      Pandas and NumPy
+    GenAI
+      RAG
+      pgvector
+      Gemini and OpenAI APIs
+      Prompt engineering
+    Backend and deploy
+      FastAPI
+      REST and WebSockets
+      PostgreSQL
+      Docker
+      GitHub Actions
+      Vercel and Render
+```
 
-### Outside code
+## Outside code
 
-I swim freestyle, and I design in Canva: posters for the IEEE student branch at my college, and a Canva Essentials certificate along the way.
+I swim freestyle, and I design in Canva: posters for the IEEE student branch at my college, and a Canva Essentials certificate along the way. That's also why my repos have banners.
