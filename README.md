@@ -24,7 +24,7 @@ I like building AI things that real people can open in a browser, not notebooks 
 <a href="https://github.com/ArslanML-Dev/mindstage"><img src="https://raw.githubusercontent.com/ArslanML-Dev/mindstage/main/docs/assets/banner.png" width="100%" alt="MindStage banner"></a>
 
 **[MindStage](https://github.com/ArslanML-Dev/mindstage)** · [open it live](https://mindstage-ai.vercel.app)
-A teacher uploads notes and Gemini turns them into a live, visual lesson. Students join with a 6-letter code and follow along over WebSockets, and their doubts are answered only from the teacher's notes (RAG on pgvector). Every lesson the model returns is checked against a strict Pydantic schema, and 21 tests run in CI.
+A teacher uploads notes and Gemini turns them into a live, visual lesson. Students join with a 6-letter code and follow along over WebSockets, and their doubts are answered only from the teacher's notes (RAG on pgvector). Every lesson the model returns is checked against a strict Pydantic schema, and 47 tests run in CI.
 `FastAPI` `PostgreSQL + pgvector` `Gemini` `WebSockets` `Next.js` `Docker`
 
 <a href="https://github.com/ArslanML-Dev/biomantra"><img src="https://raw.githubusercontent.com/ArslanML-Dev/biomantra/master/docs/assets/banner.png" width="100%" alt="Bio Mantra banner"></a>
@@ -36,8 +36,8 @@ Forecasts tomorrow's PM2.5 for a campus and explains it in one plain sentence, i
 <a href="https://github.com/ArslanML-Dev/yatra-ai"><img src="https://raw.githubusercontent.com/ArslanML-Dev/yatra-ai/master/docs/assets/banner.png" width="100%" alt="Yatra AI banner"></a>
 
 **[Yatra AI](https://github.com/ArslanML-Dev/yatra-ai)** · [open it live](https://yatra-ai-five.vercel.app)
-Built for Smart India Hackathon 2026. You describe a Lucknow trip in one sentence, typed or spoken, and a rule-based NLU and itinerary engine turns it into a day-wise plan: places are scored, grouped into 4 km clusters so each day stays in one area, and fitted into time slots. You can then edit it by chatting ("make day 2 more relaxed").
-`TypeScript` `Next.js` `Leaflet + OpenStreetMap` `Web Speech API`
+Built for Smart India Hackathon 2026. You describe a Lucknow trip in one sentence, typed or spoken, and a rule-based NLU and itinerary engine turns it into a day-wise plan: places are scored, grouped into 4 km clusters so each day stays in one area, and fitted into time slots. You can then edit it by chatting ("make day 2 more relaxed"). Gemini reads the harder requests, the rule engine covers for it when there is no key, and 210 tests run in CI.
+`TypeScript` `Next.js` `Gemini` `Leaflet + OpenStreetMap` `Web Speech API`
 
 ---
 
@@ -58,9 +58,9 @@ flowchart LR
 
 ## Competitive programming
 
-- CodeChef **2-Star**, max rating **1497**, best rank **474** (Monday Munch 032), 15 rated contests
-- **170+** problems solved on CodeChef and LeetCode
-- Doing a 30-day DSA challenge in public on LinkedIn, one post a day
+- CodeChef **2-Star**, max rating **1574**, best rank **230** (Starters 269, Div 3), 31 rated contests
+- **240+** problems solved on CodeChef and LeetCode
+- Completed a 30-day DSA challenge in public on LinkedIn
 
 ## What I work with
 
