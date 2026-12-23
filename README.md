@@ -15,7 +15,7 @@ after 11 pm
 
 I like building AI things that real people can open in a browser, not notebooks that only I can run. All three projects below are live, and each README shows how it actually works inside.
 
-**[Portfolio](https://arslan-portfolio-lac.vercel.app)** · **[Resume](https://arslan-portfolio-lac.vercel.app/resume.pdf)** · [LinkedIn](https://www.linkedin.com/in/arslan-khan-ab41b62ba/) · [LeetCode](https://leetcode.com/u/arslantechno05/) · [CodeChef](https://www.codechef.com/users/arslanml_dev) · arslantechno05@gmail.com
+**[Portfolio](https://arslan-portfolio-dusky.vercel.app)** · **[Resume](https://arslan-portfolio-dusky.vercel.app/resume.pdf)** · [LinkedIn](https://www.linkedin.com/in/arslan-khan-ab41b62ba/) · [LeetCode](https://leetcode.com/u/arslantechno05/) · [CodeChef](https://www.codechef.com/users/arslanml_dev) · arslantechno05@gmail.com
 
 ---
 
@@ -35,7 +35,7 @@ Forecasts tomorrow's PM2.5 for a campus and explains it in one plain sentence, i
 
 <a href="https://github.com/ArslanML-Dev/yatra-ai"><img src="https://raw.githubusercontent.com/ArslanML-Dev/yatra-ai/master/docs/assets/banner.png" width="100%" alt="Yatra AI banner"></a>
 
-**[Yatra AI](https://github.com/ArslanML-Dev/yatra-ai)** · [open it live](https://yatra-ai-five.vercel.app)
+**[Yatra AI](https://github.com/ArslanML-Dev/yatra-ai)** · [open it live](https://yatra-ai-xi.vercel.app)
 Built for Smart India Hackathon 2026. You describe a Lucknow trip in one sentence, typed or spoken, and a rule-based NLU and itinerary engine turns it into a day-wise plan: places are scored, grouped into 4 km clusters so each day stays in one area, and fitted into time slots. You can then edit it by chatting ("make day 2 more relaxed"). Gemini reads the harder requests, the rule engine covers for it when there is no key, and 210 tests run in CI.
 `TypeScript` `Next.js` `Gemini` `Leaflet + OpenStreetMap` `Web Speech API`
 
