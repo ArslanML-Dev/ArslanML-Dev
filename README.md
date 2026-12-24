@@ -74,7 +74,7 @@ LightGBM · SHAP · YOLOv8 · FastAPI · React and Capacitor · Docker
   </picture>
 </h2>
 
-CodeChef 2-star with a max rating of **1574** and a best rank of **230** (Starters 269, Div 3), over 31 rated contests. **240+** problems solved on CodeChef and LeetCode, and a 30-day DSA challenge finished in public on LinkedIn.
+CodeChef 2-star with a highest rating of **1533** and a best rank of **230** (Starters 269, Div 3), over 31 rated contests. **240+** problems solved on CodeChef and LeetCode, and a 30-day DSA challenge finished in public on LinkedIn.
 
 <h2>
   <picture>
