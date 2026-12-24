@@ -1,102 +1,102 @@
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="Arslan Khan, AI/ML engineer from Lucknow, B.Tech CSE (Data Science), class of 2028">
+  <a href="https://arslan-portfolio-dusky.vercel.app">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/opening-night.jpg">
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/opening-day.jpg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/opening-night.webp">
+      <img src="assets/opening-day.webp" width="100%" alt="Arslan Khan: a column of light lands and the name stands in metal against the sky. Opens the portfolio">
+    </picture>
+  </a>
 </p>
 
-```console
-$ whoami
-arslan khan · from lucknow · b.tech cse (data science) at gl bajaj, greater noida · class of 2028
+<p align="center">
+  <b><a href="https://arslan-portfolio-dusky.vercel.app">Portfolio</a></b> &nbsp;·&nbsp;
+  <b><a href="https://arslan-portfolio-dusky.vercel.app/resume.pdf">Resume</a></b> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/arslan-khan-ab41b62ba/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://leetcode.com/u/arslantechno05/">LeetCode</a> &nbsp;·&nbsp;
+  <a href="https://www.codechef.com/users/arslanml_dev">CodeChef</a> &nbsp;·&nbsp;
+  <a href="mailto:arslantechno05@gmail.com">Email</a>
+</p>
 
-$ cat now.txt
-looking for AI/ML and SDE internships
+I'm Arslan, from Lucknow, studying B.Tech CSE (Data Science) at GL Bajaj, Greater Noida, class of 2028. I build AI things that people can open in a browser, and all of these are live. **I'm looking for AI/ML and SDE internships.**
 
-$ echo $BEST_HOURS
-after 11 pm
-```
+The film above is the opening of [my portfolio](https://github.com/ArslanML-Dev/arslan-portfolio), drawn live in WebGL as you scroll.
 
-I like building AI things that real people can open in a browser, not notebooks that only I can run. All three AI projects below are live, and each README shows how it actually works inside. The fourth one is where I got to play director.
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/headings/built-dark.svg">
+    <img src="assets/headings/built-light.svg" height="30" alt="Things I've built">
+  </picture>
+</h2>
 
-**[Portfolio](https://arslan-portfolio-dusky.vercel.app)** · **[Resume](https://arslan-portfolio-dusky.vercel.app/resume.pdf)** · [LinkedIn](https://www.linkedin.com/in/arslan-khan-ab41b62ba/) · [LeetCode](https://leetcode.com/u/arslantechno05/) · [CodeChef](https://www.codechef.com/users/arslanml_dev) · arslantechno05@gmail.com
+<a href="https://github.com/ArslanML-Dev/yatra-ai">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ArslanML-Dev/yatra-ai/master/docs/assets/hero.jpg">
+    <img src="https://raw.githubusercontent.com/ArslanML-Dev/yatra-ai/master/docs/assets/hero.webp" width="100%" alt="The name Yatra AI behind Rumi Darwaza while a day passes in the sky">
+  </picture>
+</a>
 
----
+### [Yatra AI](https://github.com/ArslanML-Dev/yatra-ai) · [open it live](https://yatra-ai-xi.vercel.app)
 
-## Things I've built
+My main project, built for Smart India Hackathon 2026. You describe a Lucknow trip in one sentence, in English, Hindi or Hinglish, and get a plan for 1 to 15 days where every day has its own theme and no place repeats. Gemini may only choose from real places, and a rule engine I wrote plans the trip when Gemini can't. It also has metro walks, trains, flights, spoken directions in 16 languages, and an SOS page that works offline. 242 tests run in CI.
 
-<a href="https://github.com/ArslanML-Dev/mindstage"><img src="https://raw.githubusercontent.com/ArslanML-Dev/mindstage/main/docs/assets/banner.png" width="100%" alt="MindStage banner"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArslanML-Dev/yatra-ai/master/docs/assets/phones-dark.webp">
+  <img src="https://raw.githubusercontent.com/ArslanML-Dev/yatra-ai/master/docs/assets/phones-light.webp" width="100%" alt="Four Yatra AI screens on a phone: food, metro tours, trains and emergency help">
+</picture>
 
-**[MindStage](https://github.com/ArslanML-Dev/mindstage)** · [open it live](https://mindstage-ai.vercel.app)
-A teacher uploads notes and Gemini turns them into a live, visual lesson. Students join with a 6-letter code and follow along over WebSockets, and their doubts are answered only from the teacher's notes (RAG on pgvector). Every lesson the model returns is checked against a strict Pydantic schema, and 47 tests run in CI.
-`FastAPI` `PostgreSQL + pgvector` `Gemini` `WebSockets` `Next.js` `Docker`
+<sub>TypeScript · Next.js · Gemini · Leaflet and MapLibre on OpenStreetMap · Supabase</sub>
 
-<a href="https://github.com/ArslanML-Dev/biomantra"><img src="https://raw.githubusercontent.com/ArslanML-Dev/biomantra/master/docs/assets/banner.png" width="100%" alt="Bio Mantra banner"></a>
+<br>
 
-**[Bio Mantra](https://github.com/ArslanML-Dev/biomantra)** · [open it live](https://biomantra.vercel.app)
+<a href="https://github.com/ArslanML-Dev/mindstage"><img src="https://raw.githubusercontent.com/ArslanML-Dev/mindstage/main/docs/assets/banner.png" width="100%" alt="MindStage: every class is a performance"></a>
+
+### [MindStage](https://github.com/ArslanML-Dev/mindstage) · [open it live](https://mindstage-ai.vercel.app)
+
+A teacher names a topic or uploads notes, and Gemini turns them into a live, visual lesson. Students can join with a 6-letter code and follow over WebSockets, and their doubts are answered only from the teacher's notes (RAG on pgvector). Every lesson the model returns is checked against a strict Pydantic schema.
+
+<sub>FastAPI · PostgreSQL and pgvector · Gemini · WebSockets · Next.js · Docker</sub>
+
+<br>
+
+<a href="https://github.com/ArslanML-Dev/biomantra"><img src="https://raw.githubusercontent.com/ArslanML-Dev/biomantra/master/docs/assets/banner.png" width="100%" alt="Bio Mantra: tomorrow's PM2.5 for a campus, with the reason in one sentence"></a>
+
+### [Bio Mantra](https://github.com/ArslanML-Dev/biomantra) · [open it live](https://biomantra.vercel.app)
+
 Forecasts tomorrow's PM2.5 for a campus and explains it in one plain sentence, in English or Hindi. LightGBM trained on 37,008 hourly readings gets 26% lower error than a persistence baseline (MAE 18.1 vs 24.3 µg/m³) and 77% recall on Poor-or-worse days. It also rewards eco-actions, checking each photo with YOLOv8, a geofence and a duplicate check before anyone gets points.
-`LightGBM` `SHAP` `YOLOv8` `FastAPI` `React + Capacitor` `Docker`
 
-<a href="https://github.com/ArslanML-Dev/yatra-ai"><img src="https://raw.githubusercontent.com/ArslanML-Dev/yatra-ai/master/docs/assets/banner.png" width="100%" alt="Yatra AI banner"></a>
+<sub>LightGBM · SHAP · YOLOv8 · FastAPI · React and Capacitor · Docker</sub>
 
-**[Yatra AI](https://github.com/ArslanML-Dev/yatra-ai)** · [open it live](https://yatra-ai-xi.vercel.app)
-Built for Smart India Hackathon 2026. You describe a Lucknow trip in one sentence, typed or spoken, and a rule-based NLU and itinerary engine turns it into a day-wise plan: places are scored, grouped into 4 km clusters so each day stays in one area, and fitted into time slots. You can then edit it by chatting ("make day 2 more relaxed"). Gemini reads the harder requests, the rule engine covers for it when there is no key, and 210 tests run in CI.
-`TypeScript` `Next.js` `Gemini` `Leaflet + OpenStreetMap` `Web Speech API`
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/headings/contests-dark.svg">
+    <img src="assets/headings/contests-light.svg" height="30" alt="Contests">
+  </picture>
+</h2>
 
-<a href="https://arslan-portfolio-dusky.vercel.app"><img src="assets/portfolio.jpg" width="100%" alt="Portfolio opening: the name Arslan Khan in metal letters in front of an eclipse"></a>
+CodeChef 2-star with a max rating of **1574** and a best rank of **230** (Starters 269, Div 3), over 31 rated contests. **240+** problems solved on CodeChef and LeetCode, and a 30-day DSA challenge finished in public on LinkedIn.
 
-**[Portfolio](https://github.com/ArslanML-Dev/arslan-portfolio)** · [open it live](https://arslan-portfolio-dusky.vercel.app)
-My own site, directed like a film. Every scene is drawn live in WebGL from the scroll position, so it plays forwards and backwards with no video files. The score is original and written in Python, the skills roll as end credits, and the same page still reads without WebGL or motion.
-`JavaScript` `three.js` `GLSL` `Web Audio` `NumPy + SciPy`
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/headings/tools-dark.svg">
+    <img src="assets/headings/tools-light.svg" height="30" alt="Tools">
+  </picture>
+</h2>
 
----
+| | |
+|:--|:--|
+| **Languages** | Python, SQL |
+| **ML** | scikit-learn, LightGBM, SHAP, YOLOv8, Pandas, NumPy, PyTorch basics |
+| **GenAI** | RAG, pgvector, Gemini and OpenAI APIs, prompt engineering |
+| **Backend and deploy** | FastAPI, REST, WebSockets, PostgreSQL, Docker, GitHub Actions, Vercel, Render |
 
-## How the three AI projects fit together
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/headings/outside-code-dark.svg">
+    <img src="assets/headings/outside-code-light.svg" height="30" alt="Outside code">
+  </picture>
+</h2>
 
-They look unrelated, but each one is the same move: take something messy that a normal person says or uploads, and turn it into something checked and structured that they can act on.
+I swim freestyle, and I design in Canva: posters for the IEEE student branch at my college, and a Canva Essentials certificate along the way.
 
-```mermaid
-flowchart LR
-    a["Teacher's notes"]:::in --> b["Gemini lesson<br/>checked by a schema"]:::mid --> c["Live class<br/>MindStage"]:::out
-    d["Hourly air + weather"]:::in --> e["LightGBM + SHAP<br/>one-line reason"]:::mid --> f["Tomorrow's air<br/>Bio Mantra"]:::out
-    g["One sentence<br/>about a trip"]:::in --> h["Rule-based NLU<br/>+ itinerary engine"]:::mid --> i["Day-wise plan<br/>Yatra AI"]:::out
-
-    classDef in fill:#e6f2fb,stroke:#3a8fd6,color:#0b2545
-    classDef mid fill:#13315c,stroke:#13315c,color:#ffffff
-    classDef out fill:#8ecae6,stroke:#13315c,color:#0b2545
-```
-
-## Competitive programming
-
-- CodeChef **2-Star**, max rating **1574**, best rank **230** (Starters 269, Div 3), 31 rated contests
-- **240+** problems solved on CodeChef and LeetCode
-- Completed a 30-day DSA challenge in public on LinkedIn
-
-## What I work with
-
-```mermaid
-mindmap
-  root((Arslan))
-    Languages
-      Python
-      SQL
-    ML
-      scikit-learn
-      LightGBM
-      SHAP
-      PyTorch basics
-      YOLOv8
-      Pandas and NumPy
-    GenAI
-      RAG
-      pgvector
-      Gemini and OpenAI APIs
-      Prompt engineering
-    Backend and deploy
-      FastAPI
-      REST and WebSockets
-      PostgreSQL
-      Docker
-      GitHub Actions
-      Vercel and Render
-```
-
-## Outside code
-
-I swim freestyle, and I design in Canva: posters for the IEEE student branch at my college, and a Canva Essentials certificate along the way. That's also why my repos have banners.
+<sub>Rumi Darwaza photo: <a href="https://commons.wikimedia.org/wiki/File:Rumi_Darwaza_at_Night.JPG">Kthankbye, CC BY-SA 4.0</a>, sky replaced.</sub>
