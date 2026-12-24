@@ -38,7 +38,7 @@ The film above is the opening of [my portfolio](https://github.com/ArslanML-Dev/
 
 ### [Yatra AI](https://github.com/ArslanML-Dev/yatra-ai) · [open it live](https://yatra-ai-xi.vercel.app)
 
-My main project: a personalised AI travel companion, built for Smart India Hackathon 2026. You describe a Lucknow trip in one sentence, in English, Hindi or Hinglish, and get a plan for 1 to 15 days where every day has its own theme and no place repeats. Gemini may only choose from real places, and a rule engine I wrote plans the trip when Gemini can't. It also has metro walks, trains, flights, spoken directions in 16 languages, and an SOS page that works offline. 242 tests run in CI.
+My main project, and one I'm still building: a personalised AI travel companion. An early version was built for Smart India Hackathon 2026. You describe a Lucknow trip in one sentence, in English, Hindi or Hinglish, and get a plan for 1 to 15 days where every day has its own theme and no place repeats. Gemini may only choose from real places, and a rule engine I wrote plans the trip when Gemini can't. It also has metro walks, trains, flights, spoken directions in 16 languages, and an SOS page that works offline. 242 tests run in CI.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArslanML-Dev/yatra-ai/master/docs/assets/phones-dark.webp">
