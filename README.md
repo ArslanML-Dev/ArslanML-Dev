@@ -45,7 +45,7 @@ My main project, built for Smart India Hackathon 2026. You describe a Lucknow tr
   <img src="https://raw.githubusercontent.com/ArslanML-Dev/yatra-ai/master/docs/assets/phones-light.webp" width="100%" alt="Four Yatra AI screens on a phone: food, metro tours, trains and emergency help">
 </picture>
 
-<sub>TypeScript · Next.js · Gemini · Leaflet and MapLibre on OpenStreetMap · Supabase</sub>
+TypeScript · Next.js · Gemini · Leaflet and MapLibre on OpenStreetMap · Supabase
 
 <br>
 
@@ -55,7 +55,7 @@ My main project, built for Smart India Hackathon 2026. You describe a Lucknow tr
 
 A teacher names a topic or uploads notes, and Gemini turns them into a live, visual lesson. Students can join with a 6-letter code and follow over WebSockets, and their doubts are answered only from the teacher's notes (RAG on pgvector). Every lesson the model returns is checked against a strict Pydantic schema.
 
-<sub>FastAPI · PostgreSQL and pgvector · Gemini · WebSockets · Next.js · Docker</sub>
+FastAPI · PostgreSQL and pgvector · Gemini · WebSockets · Next.js · Docker
 
 <br>
 
@@ -65,7 +65,7 @@ A teacher names a topic or uploads notes, and Gemini turns them into a live, vis
 
 Forecasts tomorrow's PM2.5 for a campus and explains it in one plain sentence, in English or Hindi. LightGBM trained on 37,008 hourly readings gets 26% lower error than a persistence baseline (MAE 18.1 vs 24.3 µg/m³) and 77% recall on Poor-or-worse days. It also rewards eco-actions, checking each photo with YOLOv8, a geofence and a duplicate check before anyone gets points.
 
-<sub>LightGBM · SHAP · YOLOv8 · FastAPI · React and Capacitor · Docker</sub>
+LightGBM · SHAP · YOLOv8 · FastAPI · React and Capacitor · Docker
 
 <h2>
   <picture>
@@ -99,4 +99,4 @@ CodeChef 2-star with a max rating of **1574** and a best rank of **230** (Starte
 
 I swim freestyle, and I design in Canva: posters for the IEEE student branch at my college, and a Canva Essentials certificate along the way.
 
-<sub>Rumi Darwaza photo: <a href="https://commons.wikimedia.org/wiki/File:Rumi_Darwaza_at_Night.JPG">Kthankbye, CC BY-SA 4.0</a>, sky replaced.</sub>
+Rumi Darwaza photo: <a href="https://commons.wikimedia.org/wiki/File:Rumi_Darwaza_at_Night.JPG">Kthankbye, CC BY-SA 4.0</a>, sky replaced.
