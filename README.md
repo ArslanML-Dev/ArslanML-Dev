@@ -13,7 +13,7 @@ $ echo $BEST_HOURS
 after 11 pm
 ```
 
-I like building AI things that real people can open in a browser, not notebooks that only I can run. All three projects below are live, and each README shows how it actually works inside.
+I like building AI things that real people can open in a browser, not notebooks that only I can run. All three AI projects below are live, and each README shows how it actually works inside. The fourth one is where I got to play director.
 
 **[Portfolio](https://arslan-portfolio-dusky.vercel.app)** · **[Resume](https://arslan-portfolio-dusky.vercel.app/resume.pdf)** · [LinkedIn](https://www.linkedin.com/in/arslan-khan-ab41b62ba/) · [LeetCode](https://leetcode.com/u/arslantechno05/) · [CodeChef](https://www.codechef.com/users/arslanml_dev) · arslantechno05@gmail.com
 
@@ -39,9 +39,15 @@ Forecasts tomorrow's PM2.5 for a campus and explains it in one plain sentence, i
 Built for Smart India Hackathon 2026. You describe a Lucknow trip in one sentence, typed or spoken, and a rule-based NLU and itinerary engine turns it into a day-wise plan: places are scored, grouped into 4 km clusters so each day stays in one area, and fitted into time slots. You can then edit it by chatting ("make day 2 more relaxed"). Gemini reads the harder requests, the rule engine covers for it when there is no key, and 210 tests run in CI.
 `TypeScript` `Next.js` `Gemini` `Leaflet + OpenStreetMap` `Web Speech API`
 
+<a href="https://arslan-portfolio-dusky.vercel.app"><img src="assets/portfolio.jpg" width="100%" alt="Portfolio opening: the name Arslan Khan in metal letters in front of an eclipse"></a>
+
+**[Portfolio](https://github.com/ArslanML-Dev/arslan-portfolio)** · [open it live](https://arslan-portfolio-dusky.vercel.app)
+My own site, directed like a film. Every scene is drawn live in WebGL from the scroll position, so it plays forwards and backwards with no video files. The score is original and written in Python, the skills roll as end credits, and the same page still reads without WebGL or motion.
+`JavaScript` `three.js` `GLSL` `Web Audio` `NumPy + SciPy`
+
 ---
 
-## How the three fit together
+## How the three AI projects fit together
 
 They look unrelated, but each one is the same move: take something messy that a normal person says or uploads, and turn it into something checked and structured that they can act on.
 
