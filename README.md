@@ -24,16 +24,16 @@ I'm Arslan, from Lucknow, studying B.Tech CSE (Data Science) at GL Bajaj, Greate
   <a href="https://github.com/ArslanML-Dev/yatra-ai">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ArslanML-Dev/yatra-ai/master/docs/assets/hero.jpg">
-      <img src="https://raw.githubusercontent.com/ArslanML-Dev/yatra-ai/master/docs/assets/hero.webp" width="100%" alt="Yatra AI: Lucknow, from one sentence. Rumi Darwaza while a day passes in the sky">
+      <img src="https://raw.githubusercontent.com/ArslanML-Dev/yatra-ai/master/docs/assets/hero.webp" width="100%" alt="Yatranama: India, starting with Lucknow. Rumi Darwaza in lights, while a day passes in the sky">
     </picture>
   </a>
 </p>
 
-My main project, and one I'm still building: a personalised AI travel companion. You describe a Lucknow trip in one sentence, in English, Hindi or Hinglish, and get a plan for 1 to 15 days. Gemini may only choose from real places, and a rule engine I wrote plans the trip when Gemini can't. It also has metro walks, trains, spoken directions in 16 languages, and an SOS page that works offline. An early version was built for Smart India Hackathon 2026.
+**Yatranama** (formerly Yatra AI) is my main project, and I'm still building it: a personalised AI travel companion for India, starting with Lucknow. You describe a Lucknow trip in one sentence, in English, Hindi or Hinglish, and get a plan for 1 to 15 days. Gemini may only choose from real places, and a rule engine I wrote plans the trip when Gemini can't. It also has metro walks, trains, spoken directions in 16 languages, and an SOS page that works offline. An early version was built for Smart India Hackathon 2026.
 
 TypeScript · Next.js · Gemini · Leaflet and MapLibre · Supabase
 
-**[Open Yatra AI](https://yatra-ai-xi.vercel.app)** &nbsp;·&nbsp; [Code](https://github.com/ArslanML-Dev/yatra-ai)
+**[Open Yatranama](https://yatra-ai-xi.vercel.app)** &nbsp;·&nbsp; [Code](https://github.com/ArslanML-Dev/yatra-ai)
 
 <br>
 
