@@ -16,8 +16,8 @@ I'm Arslan, from Lucknow, studying B.Tech CSE (Data Science) at GL Bajaj, Greate
 | Project | What it does | See it |
 |:--|:--|:--|
 | **Yatranama** | One sentence becomes a day-by-day trip in Lucknow | [Site](https://yatra-ai-xi.vercel.app) · [Android](https://yatra-ai-xi.vercel.app/app) · [Code](https://github.com/ArslanML-Dev/yatra-ai) · [How it works](https://github.com/ArslanML-Dev/yatra-ai/blob/master/docs/README.md) |
-| **MindStage** | A topic or a teacher's notes become a visual lesson for the class | [Site](https://mindstage-ai.vercel.app) · [Code](https://github.com/ArslanML-Dev/mindstage) · [How it works](https://github.com/ArslanML-Dev/mindstage/blob/main/docs/README.md) |
-| **Bio Mantra** | Tomorrow's air on campus, with the reason in one sentence | [Site](https://biomantra.vercel.app) · [Android](https://github.com/ArslanML-Dev/biomantra/releases/tag/android) · [Code](https://github.com/ArslanML-Dev/biomantra) · [How it works](https://github.com/ArslanML-Dev/biomantra/blob/master/docs/README.md) |
+| **MindStage** | Bring the spark back to class: a topic or a teacher's notes become a visual lesson | [Site](https://mindstage-ai.vercel.app) · [Code](https://github.com/ArslanML-Dev/mindstage) · [How it works](https://github.com/ArslanML-Dev/mindstage/blob/main/docs/README.md) |
+| **Bio Mantra** | Level up where you live: know your air, act on it, and grow a tree together | [Site](https://biomantra.vercel.app) · [Android](https://github.com/ArslanML-Dev/biomantra/releases/tag/android) · [Code](https://github.com/ArslanML-Dev/biomantra) · [How it works](https://github.com/ArslanML-Dev/biomantra/blob/master/docs/README.md) |
 
 Each one says in its README what didn't work and what it still can't do.
 
@@ -46,7 +46,7 @@ TypeScript · Next.js · Gemini · Leaflet and MapLibre · Supabase
 <br>
 
 <p align="center">
-  <a href="https://github.com/ArslanML-Dev/mindstage"><img src="https://raw.githubusercontent.com/ArslanML-Dev/mindstage/main/docs/assets/banner.jpg" width="100%" alt="MindStage: any topic, drawn for the whole class"></a>
+  <a href="https://github.com/ArslanML-Dev/mindstage"><img src="https://raw.githubusercontent.com/ArslanML-Dev/mindstage/main/docs/assets/banner.jpg" width="100%" alt="MindStage: bring the spark back to class"></a>
 </p>
 
 A teacher names a topic or uploads notes, and Gemini turns them into a live, visual lesson. Students can join with a 6-letter code and follow over WebSockets, and their doubts are answered only from the teacher's notes (RAG on pgvector). Every lesson the model returns is checked against a strict Pydantic schema.
@@ -58,7 +58,7 @@ FastAPI · PostgreSQL and pgvector · Gemini · WebSockets · Next.js · Docker
 <br>
 
 <p align="center">
-  <a href="https://github.com/ArslanML-Dev/biomantra"><img src="https://raw.githubusercontent.com/ArslanML-Dev/biomantra/master/docs/assets/banner.jpg" width="100%" alt="Bio Mantra: tomorrow's air, and the reason for it"></a>
+  <a href="https://github.com/ArslanML-Dev/biomantra"><img src="https://raw.githubusercontent.com/ArslanML-Dev/biomantra/master/docs/assets/banner.jpg" width="100%" alt="Bio Mantra: level up where you live"></a>
 </p>
 
 Forecasts tomorrow's PM2.5 for a campus and explains it in one plain sentence, in English or Hindi. LightGBM trained on 37,008 hourly readings gets 26% lower error than a persistence baseline (MAE 18.1 vs 24.3 µg/m³) and 77% recall on Poor-or-worse days. It also rewards eco-actions, checking each photo with YOLOv8, a geofence and a duplicate check before anyone gets points.
