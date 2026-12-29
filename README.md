@@ -37,7 +37,7 @@ Each one says in its README what didn't work and what it still can't do.
   </a>
 </p>
 
-**Yatranama** (formerly Yatra AI) is my main project, and I'm still building it: a personalised AI travel companion for India, starting with Lucknow. You describe a Lucknow trip in one sentence, in English, Hindi or Hinglish, and get a plan for 1 to 15 days. Gemini may only choose from real places, and a rule engine I wrote plans the trip when Gemini can't. It also has metro walks, trains, spoken directions in 16 languages, and an SOS page that works offline. An early version was built for Smart India Hackathon 2026.
+**Yatranama** (formerly Yatra AI) is my main project, and I'm still building it: a personalised AI travel companion for India, starting with Lucknow. You describe a Lucknow trip in one sentence, in English, Hindi or Hinglish, and get a plan for 1 to 15 days. Gemini may only choose from real places, and a rule engine I wrote plans the trip when Gemini can't. It also has metro walks, trains, spoken directions in 17 languages, and an SOS page that works offline. An early version was built for Smart India Hackathon 2026.
 
 TypeScript · Next.js · Gemini · Leaflet and MapLibre · Supabase
 
@@ -49,7 +49,7 @@ TypeScript · Next.js · Gemini · Leaflet and MapLibre · Supabase
   <a href="https://github.com/ArslanML-Dev/mindstage"><img src="https://raw.githubusercontent.com/ArslanML-Dev/mindstage/main/docs/assets/banner.jpg" width="100%" alt="MindStage: bring the spark back to class"></a>
 </p>
 
-A teacher names a topic or uploads notes, and Gemini turns them into a live, visual lesson. Students can join with a 6-letter code and follow over WebSockets, and their doubts are answered only from the teacher's notes (RAG on pgvector). Every lesson the model returns is checked against a strict Pydantic schema.
+A teacher names a topic or uploads notes, and Gemini turns them into a live, visual lesson. Students can join with a 6-letter code and follow over WebSockets, and their doubts are answered only from the teacher's notes (RAG on pgvector). They can ask by voice and read in English or 11 Indian languages. Every lesson the model returns is checked against a strict Pydantic schema.
 
 FastAPI · PostgreSQL and pgvector · Gemini · WebSockets · Next.js · Docker
 
@@ -61,7 +61,7 @@ FastAPI · PostgreSQL and pgvector · Gemini · WebSockets · Next.js · Docker
   <a href="https://github.com/ArslanML-Dev/biomantra"><img src="https://raw.githubusercontent.com/ArslanML-Dev/biomantra/master/docs/assets/banner.jpg" width="100%" alt="Bio Mantra: level up where you live"></a>
 </p>
 
-Forecasts tomorrow's PM2.5 for a campus and explains it in one plain sentence, in English or Hindi. LightGBM trained on 37,008 hourly readings gets 26% lower error than a persistence baseline (MAE 18.1 vs 24.3 µg/m³) and 77% recall on Poor-or-worse days. It also rewards eco-actions, checking each photo with YOLOv8, a geofence and a duplicate check before anyone gets points. For someone who can't read, there is a version in [big pictures with a Hindi voice](https://biomantra.vercel.app/easy).
+Forecasts tomorrow's PM2.5 for a campus and explains it in one plain sentence, in English, Hindi or ten more Indian languages. LightGBM trained on 37,008 hourly readings gets 26% lower error than a persistence baseline (MAE 18.1 vs 24.3 µg/m³) and 77% recall on Poor-or-worse days. It also rewards eco-actions, checking each photo with YOLOv8, a geofence and a duplicate check before anyone gets points. For someone who can't read, there is a version in [big pictures with a Hindi voice](https://biomantra.vercel.app/easy).
 
 LightGBM · SHAP · YOLOv8 · FastAPI · React and Capacitor · Docker
 
