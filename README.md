@@ -13,6 +13,14 @@
 
 I'm Arslan, from Lucknow, studying B.Tech CSE (Data Science) at GL Bajaj, Greater Noida, class of 2028. I build AI things that people can open in a browser, and all of these are live. **I'm looking for AI/ML and SDE internships.**
 
+| Project | What it does | See it |
+|:--|:--|:--|
+| **Yatranama** | One sentence becomes a day-by-day trip in Lucknow | [Site](https://yatra-ai-xi.vercel.app) · [Android](https://yatra-ai-xi.vercel.app/app) · [Code](https://github.com/ArslanML-Dev/yatra-ai) · [How it works](https://github.com/ArslanML-Dev/yatra-ai/blob/master/docs/README.md) |
+| **MindStage** | A topic or a teacher's notes become a visual lesson for the class | [Site](https://mindstage-ai.vercel.app) · [Code](https://github.com/ArslanML-Dev/mindstage) · [How it works](https://github.com/ArslanML-Dev/mindstage/blob/main/docs/README.md) |
+| **Bio Mantra** | Tomorrow's air on campus, with the reason in one sentence | [Site](https://biomantra.vercel.app) · [Android](https://github.com/ArslanML-Dev/biomantra/releases/tag/android) · [Code](https://github.com/ArslanML-Dev/biomantra) · [How it works](https://github.com/ArslanML-Dev/biomantra/blob/master/docs/README.md) |
+
+Each one says in its README what didn't work and what it still can't do.
+
 <h3 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/headings/built-dark.svg">
