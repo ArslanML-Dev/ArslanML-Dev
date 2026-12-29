@@ -61,7 +61,7 @@ FastAPI · PostgreSQL and pgvector · Gemini · WebSockets · Next.js · Docker
   <a href="https://github.com/ArslanML-Dev/biomantra"><img src="https://raw.githubusercontent.com/ArslanML-Dev/biomantra/master/docs/assets/banner.jpg" width="100%" alt="Bio Mantra: level up where you live"></a>
 </p>
 
-Forecasts tomorrow's PM2.5 for a campus and explains it in one plain sentence, in English or Hindi. LightGBM trained on 37,008 hourly readings gets 26% lower error than a persistence baseline (MAE 18.1 vs 24.3 µg/m³) and 77% recall on Poor-or-worse days. It also rewards eco-actions, checking each photo with YOLOv8, a geofence and a duplicate check before anyone gets points.
+Forecasts tomorrow's PM2.5 for a campus and explains it in one plain sentence, in English or Hindi. LightGBM trained on 37,008 hourly readings gets 26% lower error than a persistence baseline (MAE 18.1 vs 24.3 µg/m³) and 77% recall on Poor-or-worse days. It also rewards eco-actions, checking each photo with YOLOv8, a geofence and a duplicate check before anyone gets points. For someone who can't read, there is a version in [big pictures with a Hindi voice](https://biomantra.vercel.app/easy).
 
 LightGBM · SHAP · YOLOv8 · FastAPI · React and Capacitor · Docker
 
