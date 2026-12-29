@@ -49,7 +49,7 @@ TypeScript · Next.js · Gemini · Leaflet and MapLibre · Supabase
   <a href="https://github.com/ArslanML-Dev/mindstage"><img src="https://raw.githubusercontent.com/ArslanML-Dev/mindstage/main/docs/assets/banner.jpg" width="100%" alt="MindStage: bring the spark back to class"></a>
 </p>
 
-A teacher names a topic or uploads notes, and Gemini turns them into a live, visual lesson. Students can join with a 6-letter code and follow over WebSockets, and their doubts are answered only from the teacher's notes (RAG on pgvector). They can ask by voice and read in English or 11 Indian languages. Every lesson the model returns is checked against a strict Pydantic schema.
+A teacher names a topic or uploads their own PowerPoint, PDF, Word file or handwritten notes, and Gemini turns them into a live, visual lesson with realistic 3D models and diagrams the class can touch. The teacher can write anywhere on it. Students can join with a 6-letter code and follow over WebSockets, and their doubts are answered only from the teacher's notes (RAG on pgvector). They can ask by voice and read in English or 11 Indian languages. Every lesson the model returns is checked against a strict Pydantic schema.
 
 FastAPI · PostgreSQL and pgvector · Gemini · WebSockets · Next.js · Docker
 
