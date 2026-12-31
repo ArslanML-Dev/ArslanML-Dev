@@ -37,7 +37,7 @@ Each one says in its README what didn't work and what it still can't do.
   </a>
 </p>
 
-**Yatranama** (formerly Yatra AI) is my main project, and I'm still building it: a personalised AI travel companion for India, starting with Lucknow. You describe a Lucknow trip in one sentence, in English, Hindi or Hinglish, and get a plan for 1 to 15 days. Gemini may only choose from real places, and a rule engine I wrote plans the trip when Gemini can't. It also has metro walks, trains, spoken directions in 17 languages, and an SOS page that works offline. An early version was built for Smart India Hackathon 2026.
+**Yatranama** (formerly Yatra AI) is my main project, and I'm still building it: a personalised AI travel companion for India, starting with Lucknow. You describe a Lucknow trip in one sentence, in English, Hindi or Hinglish, and get a plan for 1 to 15 days. Gemini may only choose from real places, and a rule engine I wrote plans the trip when Gemini can't. Opening hours show their source, and say so when nobody could confirm them. The [test results](https://github.com/ArslanML-Dev/yatra-ai/blob/master/docs/engineering/planner-eval-results.md) include what it gets wrong. It also has metro walks, trains, spoken directions in 17 languages, and an SOS page that works offline. An early version was built for Smart India Hackathon 2026.
 
 TypeScript · Next.js · Gemini · Leaflet and MapLibre · Supabase
 
