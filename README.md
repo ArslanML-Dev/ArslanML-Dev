@@ -61,7 +61,7 @@ FastAPI · PostgreSQL and pgvector · Gemini · WebSockets · Next.js · Docker
   <a href="https://github.com/ArslanML-Dev/biomantra"><img src="https://raw.githubusercontent.com/ArslanML-Dev/biomantra/master/docs/assets/banner.jpg" width="100%" alt="Bio Mantra: level up where you live"></a>
 </p>
 
-Turns what climate scientists say into plain words and one thing to do, for any village, town or city in India, in English or Hindi. Its own forecast model for Greater Noida, LightGBM trained on 37,008 hourly readings, gets 26% lower error than a persistence baseline (MAE 18.1 vs 24.3 µg/m³) and 77% recall on Poor-or-worse days. It also rewards eco-actions, checking each photo with YOLOv8, its time and place, and a duplicate check before anyone gets points. For someone who can't read, there is a version in [big photos with a Hindi voice](https://biomantra.vercel.app/easy).
+Turns what climate scientists say into plain words and one thing to do, for any village, town or city in India, in English or Hindi. Its own forecast model for Greater Noida, LightGBM trained on 37,008 hourly readings, was tested on two years of days with the weather forecasts of those days: 18.6 µg/m³ off on average from the CAMS air model it learned from, against 21.4 for "same as the last 24 hours" and 25.6 for "same as now". Against the ground station it is 40 off, and [the full test](https://github.com/ArslanML-Dev/biomantra/blob/master/docs/EVALUATION.md) says why. It also rewards eco-actions, checking each photo's content (YOLOv8, still weak in our test), its time and place, and for duplicates. For someone who can't read, there is a version in [big photos with a Hindi voice](https://biomantra.vercel.app/easy).
 
 LightGBM · SHAP · YOLOv8 · FastAPI · React and Capacitor · Docker
 
